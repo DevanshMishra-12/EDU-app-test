@@ -2,5 +2,14 @@
 __pycache__/
 *.pyc
 .venv/
+venv/
+edu_env/
 data.json
 vector_db.pkl
+backend.log
+backend.err.log
+chromedriver.exe
+desktop.ini
+.DS_Store
+frontend/node_modules/
+frontend/dist/
